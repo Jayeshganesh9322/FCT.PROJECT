@@ -1,0 +1,9 @@
+.nav-item:hover{
+            background-color: rgb(48, 165, 215);
+        }
+        .nav-link{
+color: rgb(17, 149, 219);
+        }
+        .card-body:hover{
+         box-shadow: ;  
+        } 
